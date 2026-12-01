@@ -17,9 +17,8 @@ pinned: true
 - **Endpoint de Santé (`/healthz`)** : [**https://5678-iskgj1djaxd4dldx1oft3.e2b.app/healthz**](https://5678-iskgj1djaxd4dldx1oft3.e2b.app/healthz)
 
 ### 🔑 Identifiants Administrateur (Owner)
-*(La connexion automatique est déjà activée sur l'URL ci-dessus, vous arrivez directement dans l'éditeur)*
 - **Email** : `contact.waktpay@gmail.com`
-- **Mot de passe** : `WaktPayN8n2026!`
+- **Mot de passe** : (retiré – ne jamais écrire de mot de passe dans ce dépôt)
 - **Fuseau horaire** : `Africa/Nouakchott` (UTC+0)
 
 ---

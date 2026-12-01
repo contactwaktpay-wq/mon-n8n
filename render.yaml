@@ -15,7 +15,9 @@ services:
       - key: N8N_PROTOCOL
         value: "https"
       - key: DB_TYPE
-        value: "sqlite"
+        value: "postgresdb"
+      - key: DB_POSTGRESDB_PASSWORD
+        sync: false
       - key: GENERIC_TIMEZONE
         value: "Africa/Nouakchott"
       - key: TZ

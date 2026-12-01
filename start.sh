@@ -25,7 +25,7 @@ elif [ -n "$KOYEB_PUBLIC_DOMAIN" ] && [ -z "$WEBHOOK_URL" ]; then
   export N8N_EDITOR_BASE_URL="https://${KOYEB_PUBLIC_DOMAIN%/}/"
 fi
 
-# Initialisation automatique du compte Owner + Keep-Alive 24/7 en arrière-plan
+# Keep-Alive 24/7 en arrière-plan
 (
   # Attendre que n8n soit prêt
   for i in $(seq 1 60); do
@@ -35,11 +35,7 @@ fi
     sleep 2
   done
 
-  # Configurer automatiquement le compte Owner au premier démarrage
-  wget -q -O /dev/null \
-    --header="Content-Type: application/json" \
-    --post-data='{"email":"contact.waktpay@gmail.com","firstName":"Waktwassal","lastName":"WaktPay","password":"WaktPayN8n2026!"}' \
-    "http://127.0.0.1:${N8N_PORT}/rest/owner/setup" 2>/dev/null || true
+  # (v1.123) Plus de création automatique du compte : aucun mot de passe dans ce dépôt.
 
   # Boucle Anti-Veille (toutes les 4 minutes < 15 minutes Render)
   while true; do
